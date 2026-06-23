@@ -1,0 +1,11 @@
+edu/rutmiit/demo/events/CreditRecordEvent$Updated.class
+edu/rutmiit/demo/events/CreditRecordEvent$Enriched.class
+edu/rutmiit/demo/events/BorrowerEvent$Deleted.class
+edu/rutmiit/demo/events/BorrowerEvent.class
+edu/rutmiit/demo/events/CreditRecordEvent$Deleted.class
+edu/rutmiit/demo/events/BorrowerEvent$Created.class
+edu/rutmiit/demo/events/RoutingKeys.class
+edu/rutmiit/demo/events/CreditRecordEvent.class
+edu/rutmiit/demo/events/CreditRecordEvent$Created.class
+edu/rutmiit/demo/events/EventEnvelope.class
+edu/rutmiit/demo/events/EventMetadata.class

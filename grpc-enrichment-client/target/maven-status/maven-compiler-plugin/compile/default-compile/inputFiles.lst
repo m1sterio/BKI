@@ -1,0 +1,5 @@
+/Users/aleksey/Учеба/6 семестр/SOP/Учебные проекты/bank/grpc-enrichment-client/src/main/java/edu/rutmiit/demo/grpcenrichment/GrpcEnrichmentClientApplication.java
+/Users/aleksey/Учеба/6 семестр/SOP/Учебные проекты/bank/grpc-enrichment-client/src/main/java/edu/rutmiit/demo/grpcenrichment/config/GrpcClientConfig.java
+/Users/aleksey/Учеба/6 семестр/SOP/Учебные проекты/bank/grpc-enrichment-client/src/main/java/edu/rutmiit/demo/grpcenrichment/config/RabbitMQConfig.java
+/Users/aleksey/Учеба/6 семестр/SOP/Учебные проекты/bank/grpc-enrichment-client/src/main/java/edu/rutmiit/demo/grpcenrichment/listener/CreditRecordCreatedListener.java
+/Users/aleksey/Учеба/6 семестр/SOP/Учебные проекты/bank/grpc-enrichment-client/src/main/java/edu/rutmiit/demo/grpcenrichment/publisher/EnrichmentEventPublisher.java

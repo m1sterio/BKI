@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!--
+        # Собрать всё
+        ./mvnw install -DskipTests
+
+        cd bureau-rest && ../mvnw spring-boot:run
+        cd audit-service && ../mvnw spring-boot:run
+        cd grpc-analytics-server && ../mvnw spring-boot:run
+        cd grpc-enrichment-client && ../mvnw spring-boot:run
+        cd notification-service && ../mvnw spring-boot:run
+    -->
+
+    <groupId>edu.rutmiit.demo</groupId>
+    <artifactId>credit-bureau-root</artifactId>
+    <version>1.0</version>
+    <packaging>pom</packaging>
+    <name>credit-bureau [root aggregator]</name>
+
+    <modules>
+        <module>credit-api-contract</module>
+        <module>credit-events-contract</module>
+        <module>credit-grpc-contract</module>
+        <module>bureau-rest</module>
+        <module>audit-service</module>
+        <module>grpc-analytics-server</module>
+        <module>grpc-enrichment-client</module>
+        <module>notification-service</module>
+    </modules>
+
+</project>

@@ -1,0 +1,113 @@
+scalar DateTime
+scalar Date
+
+type Borrower {
+    id: ID!
+    firstName: String!
+    lastName: String!
+    middleName: String
+    fullName: String!
+    birthDate: Date
+    region: String
+    externalId: String
+    recordsCount: Int!
+    creditRecords(page: Int = 0, size: Int = 20): CreditRecordConnection!
+}
+
+type CreditRecord {
+    id: ID!
+    type: String!
+    amount: String!
+    currency: String!
+    eventDate: Date!
+    creditorName: String!
+    status: String!
+    contractReference: String!
+    description: String
+    createdAt: DateTime
+    updatedAt: DateTime
+    borrower: Borrower!
+}
+
+type CreditRecordConnection {
+    content: [CreditRecord!]!
+    pageInfo: PageInfo!
+    totalElements: Int!
+}
+
+type BorrowerConnection {
+    content: [Borrower!]!
+    pageInfo: PageInfo!
+    totalElements: Int!
+}
+
+type PageInfo {
+    pageNumber: Int!
+    pageSize: Int!
+    totalPages: Int!
+    last: Boolean!
+}
+
+input CreateCreditRecordInput {
+    type: String!
+    amount: String!
+    currency: String!
+    eventDate: Date!
+    creditorName: String!
+    status: String!
+    contractReference: String!
+    borrowerId: ID!
+    description: String
+}
+
+input UpdateCreditRecordInput {
+    type: String!
+    amount: String!
+    currency: String!
+    eventDate: Date!
+    creditorName: String!
+    status: String!
+    contractReference: String!
+    description: String
+}
+
+input CreateBorrowerInput {
+    firstName: String!
+    lastName: String!
+    middleName: String
+    birthDate: Date!
+    region: String!
+    externalId: String!
+}
+
+input UpdateBorrowerInput {
+    firstName: String!
+    lastName: String!
+    middleName: String
+    birthDate: Date!
+    region: String!
+    externalId: String!
+}
+
+input CreditRecordFilter {
+    borrowerId: ID
+    type: String
+    status: String
+    creditorSearch: String
+}
+
+type Query {
+    creditRecord(id: ID!): CreditRecord
+    creditRecords(filter: CreditRecordFilter, page: Int = 0, size: Int = 20): CreditRecordConnection!
+    borrower(id: ID!): Borrower
+    borrowers(page: Int = 0, size: Int = 20): BorrowerConnection!
+}
+
+type Mutation {
+    createCreditRecord(input: CreateCreditRecordInput!): CreditRecord!
+    updateCreditRecord(id: ID!, input: UpdateCreditRecordInput!): CreditRecord!
+    deleteCreditRecord(id: ID!): Boolean!
+    createBorrower(input: CreateBorrowerInput!): Borrower!
+    updateBorrower(id: ID!, input: UpdateBorrowerInput!): Borrower!
+    deleteBorrower(id: ID!): Boolean!
+}

@@ -1,0 +1,5 @@
+/Users/aleksey/Учеба/6 семестр/SOP/Учебные проекты/bank/notification-service/src/main/java/edu/rutmiit/demo/notificationservice/NotificationServiceApplication.java
+/Users/aleksey/Учеба/6 семестр/SOP/Учебные проекты/bank/notification-service/src/main/java/edu/rutmiit/demo/notificationservice/config/RabbitMQConfig.java
+/Users/aleksey/Учеба/6 семестр/SOP/Учебные проекты/bank/notification-service/src/main/java/edu/rutmiit/demo/notificationservice/config/WebSocketConfig.java
+/Users/aleksey/Учеба/6 семестр/SOP/Учебные проекты/bank/notification-service/src/main/java/edu/rutmiit/demo/notificationservice/listener/EventNotificationListener.java
+/Users/aleksey/Учеба/6 семестр/SOP/Учебные проекты/bank/notification-service/src/main/java/edu/rutmiit/demo/notificationservice/websocket/NotificationWebSocketHandler.java
